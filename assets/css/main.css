@@ -56,18 +56,6 @@ body.project-body {
     background-size: 30%;
 }
 
-.specialist-content {
-    background: url("../images/blurred_dots_bottom.png");
-    background-repeat: no-repeat;
-    background-position: bottom left;
-    background-size: 30%;
-}
-
-.wrapper{
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
 .send-button {
   background-image: url('../images/add-project-button.svg');
   background-repeat: no-repeat;
@@ -77,22 +65,6 @@ body.project-body {
 }
 
 /*Header*/
-.header-container{
-    background: #fff url("../images/blurred_dots.png");
-    background-repeat: no-repeat;
-    background-position: right;
-    background-size: contain;
-    height: calc(100vh - 72px);
-    display: flex;
-    align-items: center;
-}
-
-header{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
 h1, h2{
     font-family: 'Miriam Libre', serif; 
 }
@@ -103,13 +75,6 @@ h1, h2{
     border-radius: 2px;
 }
 
-.highlight-specialist {
-    box-shadow: inset 0 -38px 0 #FF80DB, inset 0 -1px 0 black
-}
-
-.highlight-project {
-    box-shadow: inset 0 -38px 0 #AEFFEC, inset 0 -1px 0 black
-}
 label {
     color: black;
     font-family: 'Miriam Libre', serif;
@@ -118,16 +83,12 @@ label {
 }
 
 input[type=text] {
-    background-color: #FFDFF6;
+    background-color: #AEFFEC;
     padding: 12px 5px;
     margin: 8px 0;
     box-sizing: border-box;
     border: none;
     color: #4b4b4b;
-} 
-
-.form-project input[type=text] {
-    background-color: #AEFFEC;
 }
 
 #specialist-info {
@@ -146,7 +107,7 @@ input[type=text] {
 }
 
 option {
-    background-color: #FFDFF6;
+    background-color: #AEFFEC;
     width: 60%;
     padding: 12px 5px;
     margin: 8px 0;
@@ -161,19 +122,8 @@ input::placeholder {
   opacity: 0.7;
 }
 
-.field_hr {
-    background-color: #FF80DB; 
-    margin-bottom: 20px;
-    opacity: 1;
-    height: 4px;
-}
-
-.form-project .field_hr {
-    background-color: #AEFFEC; 
-}
-
 textarea {
-    background-color: #FFDFF6;
+    background-color: #AEFFEC;
     padding: 15px 20px;
     margin: 8px 0;
     box-sizing: border-box;
@@ -182,10 +132,6 @@ textarea {
 }
 textarea:focus-visible, input:focus-visible{
   outline: none !important;
-}
-
-.form-project textarea {
-    background-color: #AEFFEC;
 }
 
 .form-control{
