@@ -7,6 +7,7 @@ footer_button: Fill out the form
 footer_link: /project/add
 learn_more_title: The Open Knowledge Network connects those in the open knowledge movement
 learn_more_description: We enable people to take action to achieve local impact, and collaborate with like-minded communities worldwide.
+learn_more_link: /project/add
 type: project
 bodyClasses: project-body
 layout: projects-list

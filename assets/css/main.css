@@ -76,14 +76,6 @@ body.project-body {
   width: 160px;
 }
 
-.specialist-send-button {
-  background-image: url('../images/specialist-button.svg');
-  background-repeat: no-repeat;
-  background-size: 100% 100%;
-  min-height: 90px;
-  width: 160px;
-}
-
 /*Header*/
 .header-container{
     background: #fff url("../images/blurred_dots.png");
@@ -201,11 +193,6 @@ textarea:focus-visible, input:focus-visible{
   padding-left: 20px;
 }
 
-.form-control-specialist{
-  border: 3px solid #FF80DB;
-  padding-left: 20px;
-}
-
 input[type="text"]{
   padding: 15px 20px;
 }
@@ -213,18 +200,6 @@ input[type="text"]{
 textarea::placeholder {
   color: black;
   opacity: 0.7;
-}
-
-.project-banner {
-  background-color: #FF80DB;
-}
-
-.projects-list-banner {
-  background-color: #00D1FF;
-}
-
-.specialist-banner {
-  background-color: #AEFFEC;
 }
 
 .add-project-action {
@@ -291,23 +266,6 @@ mark.specialist {
 
 .bg-specialist{
   background-color: #FF80DB;
-}
-
-.add-specialist-button{
-  background: rgba(255, 255, 255, 0) url('../images/specialist-button.svg');
-  background-repeat: no-repeat;
-  background-size: 100% 100%;
-  min-height: 182px;
-  min-width: 120px;
-  width: 100%;
-}
-
-.add-specialist-button:hover{
-  cursor: pointer;
-}
-
-.add-specialist-button > div {
-  max-width: 200px;
 }
 
 .specialist-card {

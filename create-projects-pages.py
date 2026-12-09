@@ -2,8 +2,11 @@
 # -*- coding: utf-8 -*-
 
 import csv
+import os
 import re
 import shutil
+
+os.makedirs('content/project', exist_ok=True)
 
 with open('okfn-network-projects.csv', mode = 'r') as file:
 

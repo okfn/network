@@ -16,9 +16,6 @@ module.exports = withMT({
       },
       'aeroblue':{
         500: '#AEFFEC'
-      },
-      'lightpink':{
-        500: '#ff80db'
       }
     },
     extend: {

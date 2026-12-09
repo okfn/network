@@ -2,8 +2,11 @@
 # -*- coding: utf-8 -*-
 
 import csv
+import os
 import re
 import shutil
+
+os.makedirs('content/specialist', exist_ok=True)
 
 with open('okfn-network-experts.csv', mode = 'r') as file:
 
