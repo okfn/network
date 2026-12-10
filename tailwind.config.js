@@ -12,10 +12,7 @@ module.exports = withMT({
       'project': '#AEFFEC',
       'specialist': '#FF80DB',
       'skyblue': {
-        500: '00D1FF',
-      },
-      'aeroblue':{
-        500: '#AEFFEC'
+        500: '00D1FF'
       }
     },
     extend: {
